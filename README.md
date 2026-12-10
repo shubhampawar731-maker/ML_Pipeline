@@ -23,9 +23,11 @@ python cars93_pipeline.py
 ## Results
 | Model | R2 | MAE | RMSE |
 |---|---|---|---|
-| Linear Regression | _add_ | _add_ | _add_ |
-| Decision Tree | _add_ | _add_ | _add_ |
-| Random Forest | _add_ | _add_ | _add_ |
+| Linear Regression | 0.986 | 0.393| 1.1517 |
+| Decision Tree | 0.95 | 1.64 | 2.16 |
+| Random Forest | 0.96 | 1.21 | 1.86 |
+
+
 
 ## Limitations
 - The dataset is small, so scores can change a lot with a different split.
